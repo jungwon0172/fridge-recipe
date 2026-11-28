@@ -86,3 +86,34 @@
 - [우유식빵토스트](https://fridge-recipe-mauve.vercel.app/recipe/milk-toast.html): 5분, 매우 쉬움, 필수 재료 식빵, 우유, 설탕
 - [매운 떡볶이](https://fridge-recipe-mauve.vercel.app/recipe/tteokbokki.html): 20분, 쉬움, 필수 재료 떡, 어묵, 고추장, 대파
 - [만두전](https://fridge-recipe-mauve.vercel.app/recipe/mandu-jeon.html): 15분, 쉬움, 필수 재료 만두, 계란, 식용유
+
+## 카테고리별 레시피 모음
+
+- [자취 밥 요리 레시피 14가지](https://fridge-recipe-mauve.vercel.app/category/rice.html): 볶음밥·덮밥·카레
+- [자취 면 요리 레시피 7가지](https://fridge-recipe-mauve.vercel.app/category/noodles.html): 라면·우동·파스타·국수
+- [자취 국·찌개 레시피 7가지](https://fridge-recipe-mauve.vercel.app/category/soup.html): 찌개·국
+- [자취 반찬 레시피 23가지](https://fridge-recipe-mauve.vercel.app/category/side-dish.html): 밑반찬·도시락 반찬
+- [자취 술안주 레시피 7가지](https://fridge-recipe-mauve.vercel.app/category/anju.html): 혼술·홈술 안주
+- [자취 간식 레시피 5가지](https://fridge-recipe-mauve.vercel.app/category/snack.html): 토스트·분식
+
+## 재료별 레시피 모음
+
+- [재료별 자취 레시피 전체](https://fridge-recipe-mauve.vercel.app/ingredients.html)
+- [대파로 만드는 자취 요리](https://fridge-recipe-mauve.vercel.app/ingredient/green-onion.html): 레시피 45개
+- [계란으로 만드는 자취 요리](https://fridge-recipe-mauve.vercel.app/ingredient/egg.html): 레시피 32개
+- [당근으로 만드는 자취 요리](https://fridge-recipe-mauve.vercel.app/ingredient/carrot.html): 레시피 15개
+- [양파로 만드는 자취 요리](https://fridge-recipe-mauve.vercel.app/ingredient/onion.html): 레시피 15개
+- [밥으로 만드는 자취 요리](https://fridge-recipe-mauve.vercel.app/ingredient/rice.html): 레시피 14개
+- [치즈로 만드는 자취 요리](https://fridge-recipe-mauve.vercel.app/ingredient/cheese.html): 레시피 13개
+- [김치로 만드는 자취 요리](https://fridge-recipe-mauve.vercel.app/ingredient/kimchi.html): 레시피 12개
+- [두부로 만드는 자취 요리](https://fridge-recipe-mauve.vercel.app/ingredient/tofu.html): 레시피 7개
+- [감자로 만드는 자취 요리](https://fridge-recipe-mauve.vercel.app/ingredient/potato.html): 레시피 6개
+- [스팸으로 만드는 자취 요리](https://fridge-recipe-mauve.vercel.app/ingredient/spam.html): 레시피 6개
+- [어묵으로 만드는 자취 요리](https://fridge-recipe-mauve.vercel.app/ingredient/fish-cake.html): 레시피 5개
+- [참치캔으로 만드는 자취 요리](https://fridge-recipe-mauve.vercel.app/ingredient/canned-tuna.html): 레시피 5개
+- [라면으로 만드는 자취 요리](https://fridge-recipe-mauve.vercel.app/ingredient/ramen.html): 레시피 4개
+- [소시지로 만드는 자취 요리](https://fridge-recipe-mauve.vercel.app/ingredient/sausage.html): 레시피 4개
+- [우유로 만드는 자취 요리](https://fridge-recipe-mauve.vercel.app/ingredient/milk.html): 레시피 4개
+- [만두로 만드는 자취 요리](https://fridge-recipe-mauve.vercel.app/ingredient/dumpling.html): 레시피 3개
+- [버섯으로 만드는 자취 요리](https://fridge-recipe-mauve.vercel.app/ingredient/mushroom.html): 레시피 3개
+- [식빵으로 만드는 자취 요리](https://fridge-recipe-mauve.vercel.app/ingredient/bread.html): 레시피 3개
