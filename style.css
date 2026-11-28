@@ -67,7 +67,7 @@ nav.main a:hover{color:var(--sage-deep);}
 
 
 /* Hero / Fridge door */
-.hero{padding:44px 0 8px;}
+.hero{padding-top:44px; padding-bottom:8px;}
 .hero .eyebrow{
   font-family:'IBM Plex Mono',monospace;
   font-size:13px;color:var(--sage);
@@ -252,7 +252,7 @@ nav.main a:hover{color:var(--sage-deep);}
 .rcard .go{font-size:13px; color:var(--sage-deep); font-weight:600; margin-top:auto;}
 
 /* Recipe detail */
-.recipe-head{padding:36px 0 10px;}
+.recipe-head{padding-top:36px; padding-bottom:10px;}
 .recipe-head .cat-tag{
   font-family:'IBM Plex Mono',monospace; font-size:13px; color:var(--sage);
   background:rgba(94,131,103,0.1); padding:4px 10px; border-radius:6px; display:inline-block; margin-bottom:12px;
@@ -296,7 +296,7 @@ nav.main a:hover{color:var(--sage-deep);}
 }
 .tip-box b{color:#8c631f;}
 
-.related{margin:30px 0 50px;}
+.related{margin-top:30px; margin-bottom:50px;}
 .related h2{font-size:18px;}
 
 /* Ad placeholder (pre-approval safe box, fixed height so no layout jump) */
@@ -325,7 +325,7 @@ footer.site nav a:hover{color:var(--sage-deep);}
 .static h1{font-size:30px;}
 .static h2{font-size:19px; margin-top:30px;}
 .static p, .static li{color:var(--ink-soft); font-size:15px;}
-.static{padding:40px 0 70px;}
+.static{padding-top:40px; padding-bottom:70px;}
 
 /* Cookie consent */
 #cookie-banner{
@@ -356,7 +356,7 @@ footer.site nav a:hover{color:var(--sage-deep);}
   .ing-list{grid-template-columns:1fr;}
   .recipe-head h1{font-size:24px;}
   .card-grid{grid-template-columns:1fr;}
-  .wrap, .wrap-narrow{padding:0 16px;}
+  .wrap, .wrap-narrow{padding-left:16px; padding-right:16px;}
 }
 
 /* ---- fridge door bar: keep it on the outer edge, never over chips ---- */
@@ -386,7 +386,7 @@ footer.site nav a:hover{color:var(--sage-deep);}
 .faq-item h3{font-family:'Pretendard',sans-serif; font-weight:700; font-size:15.5px; color:var(--ink); margin:0 0 6px;}
 .faq-item p{margin:0; font-size:14.5px; color:var(--ink-soft);}
 .updated{font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink-soft); margin:18px 0 0;}
-.about-sec{margin:56px 0 0;}
+.about-sec{margin-top:56px;}
 .about-sec h2{font-size:22px; margin:0 0 10px;}
 .about-sec p{color:var(--ink-soft); font-size:15px; margin:0 0 12px;}
 .dir-cat{font-size:17px; margin:22px 0 8px;}
@@ -402,4 +402,33 @@ footer.site nav a:hover{color:var(--sage-deep);}
   .facts{grid-template-columns:1fr 1fr;}
   .dir-list{grid-template-columns:1fr;}
   .no-result-add button{display:block; margin:8px 0 0;}
+}
+
+/* ---- SEO landing pages ---- */
+.page-head{padding-top:36px; padding-bottom:6px;}
+.page-head h1{font-size:34px; margin:0 0 12px;}
+.page-head .lead{color:var(--ink-soft); font-size:15.5px; max-width:700px; margin:0 0 18px;}
+.sec{margin-top:34px;}
+.sec h2{font-size:20px; margin:0 0 4px;}
+.sec p.note{color:var(--ink-soft); font-size:13.5px; margin:0 0 14px;}
+.sec .card-grid{margin-top:14px;}
+.chip-links{display:flex; flex-wrap:wrap; gap:8px; margin:10px 0 0;}
+.chip-links a{display:inline-flex; align-items:center; gap:6px; padding:8px 13px; border-radius:999px; background:var(--panel); border:1px solid var(--line); font-size:13.5px; box-shadow:var(--shadow-sm); transition:transform .12s ease, border-color .12s ease;}
+.chip-links a:hover{transform:translateY(-2px); border-color:var(--sage);}
+.chip-links a small{font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--ink-soft);}
+.more-links{margin:18px 0 0; display:flex; gap:10px 18px; flex-wrap:wrap; font-size:14px; font-weight:600;}
+.more-links a{color:var(--sage-deep);}
+.more-links a:hover{text-decoration:underline;}
+.faq-sec{margin-top:44px;}
+.fcats{display:flex; flex-wrap:wrap; align-items:center; gap:6px 16px; margin-bottom:20px; font-size:13.5px;}
+.fcats span{font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--sage-deep); margin-right:4px;}
+.fcats a:hover{color:var(--sage-deep);}
+.ing-list a{border-bottom:1px solid transparent; transition:border-color .12s ease;}
+.ing-list a:hover{color:var(--sage-deep); border-bottom-color:var(--sage);}
+.hub-group{margin-top:30px;}
+.hub-group h2{font-size:19px; margin:0 0 4px;}
+@media (max-width:640px){
+  .page-head{padding-top:28px;}
+  .page-head h1{font-size:25px;}
+  .sec{margin-top:28px;}
 }
