@@ -1,91 +1,176 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://fridge-recipe-mauve.vercel.app/</loc><lastmod>2026-11-28</lastmod><priority>1.0</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/ingredients.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/category/rice.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/category/noodles.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/category/soup.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/category/side-dish.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/category/anju.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/category/snack.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/green-onion.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/egg.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/carrot.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/onion.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/rice.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/cheese.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/kimchi.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/tofu.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/potato.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/spam.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/fish-cake.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/canned-tuna.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/ramen.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/sausage.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/milk.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/dumpling.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/mushroom.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/bread.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/kimchi-fried-rice.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/tofu-kimchi-jjigae.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/spam-mayo-rice.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/egg-ramen.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/cheese-ramen.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/tuna-mayo-rice.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/egg-tofu-jorim.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/sausage-vegetable-stir-fry.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/eomuk-guk.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/kimchi-mandu-soup.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/potato-curry.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/bean-sprout-namul.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/cheese-egg-toast.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/kimchi-cheese-toast.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/gochujang-pork-bulgogi.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/soybean-paste-stew.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/spam-kimchi-bokkeum.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/carrot-egg-fried-rice.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/mushroom-butter-rice.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/soy-sauce-egg-rice.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/canned-tuna-kimchi-jjigae.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/onion-egg-soup.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/zucchini-egg-stir-fry.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/potato-jorim.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/bacon-mushroom-pasta.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/gyeranjjim.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/sausage-fried-rice.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/kimchi-tofu-bokkeum.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/corn-cheese.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/milk-toast.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/kimchi-udon.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/spam-bokkeumbap-doshirak.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/garlic-butter-mushroom.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/cabbage-egg-rice.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/kimchi-bacon-fried-rice.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/onion-tuna-jeon.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/spicy-eomuk-bokkeum.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/milk-curry-udon.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/potato-egg-salad.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/kimchi-bibim-guksu.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/tteokbokki.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/rabokki.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/potato-carrot-stir-fry.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/shrimp-fried-rice.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/buchujeon.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/bean-sprout-rice.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/beef-radish-soup.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/jinmichae-bokkeum.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/spicy-cucumber-muchim.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/tuna-kimchi-fried-rice.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/potato-pancake.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/tofu-steak.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/tomato-egg-stir-fry.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/spinach-namul.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/eggplant-stir-fry.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/squid-gochujang-bokkeum.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/gyeranmari.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/recipe/mandu-jeon.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/about.html</loc><lastmod>2026-11-28</lastmod><priority>0.3</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/contact.html</loc><lastmod>2026-11-28</lastmod><priority>0.3</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/privacy.html</loc><lastmod>2026-11-28</lastmod><priority>0.3</priority></url>
-  <url><loc>https://fridge-recipe-mauve.vercel.app/terms.html</loc><lastmod>2026-11-28</lastmod><priority>0.3</priority></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/kimchi-fried-rice.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/tofu-kimchi-jjigae.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/spam-mayo-rice.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/egg-ramen.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/cheese-ramen.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/tuna-mayo-rice.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/egg-tofu-jorim.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/sausage-vegetable-stir-fry.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/eomuk-guk.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/kimchi-mandu-soup.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/potato-curry.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/bean-sprout-namul.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/cheese-egg-toast.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/kimchi-cheese-toast.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/gochujang-pork-bulgogi.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/soybean-paste-stew.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/spam-kimchi-bokkeum.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/carrot-egg-fried-rice.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/mushroom-butter-rice.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/soy-sauce-egg-rice.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/canned-tuna-kimchi-jjigae.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/onion-egg-soup.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/zucchini-egg-stir-fry.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/potato-jorim.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/bacon-mushroom-pasta.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/gyeranjjim.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/sausage-fried-rice.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/kimchi-tofu-bokkeum.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/corn-cheese.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/milk-toast.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/kimchi-udon.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/spam-bokkeumbap-doshirak.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/garlic-butter-mushroom.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/cabbage-egg-rice.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/kimchi-bacon-fried-rice.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/onion-tuna-jeon.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/spicy-eomuk-bokkeum.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/milk-curry-udon.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/potato-egg-salad.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/kimchi-bibim-guksu.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/tteokbokki.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/rabokki.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/potato-carrot-stir-fry.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/shrimp-fried-rice.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/buchujeon.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/bean-sprout-rice.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/beef-radish-soup.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/jinmichae-bokkeum.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/spicy-cucumber-muchim.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/tuna-kimchi-fried-rice.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/potato-pancake.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/tofu-steak.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/tomato-egg-stir-fry.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/spinach-namul.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/eggplant-stir-fry.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/squid-gochujang-bokkeum.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/gyeranmari.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/mandu-jeon.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/soy-chicken.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/dakbokkeumtang.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/chicken-fried-rice.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/dakgalbi.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/chicken-salad.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/chicken-porridge.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/chicken-curry.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/oyakodon.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/tuna-rice-ball.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/tuna-sandwich.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/tuna-bibimbap.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/tuna-tofu-jorim.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/tuna-pasta.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/mandu-guk.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/mandu-gratin.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/bibim-mandu.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/katsudon.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/nugget-mayo-rice.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/shrimp-garlic-pasta.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/shrimp-egg-soup.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/bean-sprout-gukbap.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/omurice.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/egg-porridge.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/kimchi-porridge.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/microwave-cheese-rice.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/soy-bibim-guksu.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/janchi-guksu.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/tomato-pasta.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/fried-ramen.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/egg-soup.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/sundubu-jjigae.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/miyeok-guk.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/bean-sprout-soup.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/potato-soup.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/budae-jjigae.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/mung-sprout-stir-fry.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/crab-stick-jeon.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/cabbage-bacon.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/broccoli-tofu.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/microwave-eggplant.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/tortilla-pizza.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipe/sweet-potato-matang.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/combo/kimchi-tofu.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/combo/egg-onion.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/combo/egg-rice.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/combo/egg-green-onion.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/combo/kimchi-rice.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/combo/kimchi-canned-tuna.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/combo/spam-kimchi.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/combo/potato-onion.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/combo/cheese-bread.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/combo/egg-carrot.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/combo/tofu-green-onion.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/combo/fish-cake-green-onion.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/combo/chicken-onion.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/combo/cabbage-egg.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/combo/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/category/rice.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/category/noodles.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/category/soup.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/category/side-dish.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/category/anju.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/category/snack.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/recipes.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/egg.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/tofu.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/kimchi.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/green-onion.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/onion.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/potato.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/carrot.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/rice.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/cheese.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/canned-tuna.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/spam.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/fish-cake.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/bread.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/milk.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/mushroom.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/sausage.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/dumpling.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/ramen.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/chicken.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/pork.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/bean-sprout.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/cabbage.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/shrimp.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/ingredient/zucchini.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/ingredients.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/storage.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/spoiled.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/freezing.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/leftover.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/glossary.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/read/one-week-plan.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/read/fridge-map.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/read/basic-seasonings.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/read/frozen-rice.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/read/heat-level.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/read/measuring.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/read/sour-kimchi.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/read/safe-thawing.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/read/fix-taste.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/read/minimum-tools.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/read/microwave-cooking.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/read/date-labels.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/read/shopping-for-one.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/read/lunchbox.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/read/leftover-remix.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/read/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/about.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/contact.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/privacy.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fridge-recipe-mauve.vercel.app/terms.html</loc><lastmod>2026-12-26</lastmod></url>
 </urlset>
